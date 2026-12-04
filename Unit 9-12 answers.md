@@ -10,7 +10,7 @@
 
    **Explanation:** This is a property of extensive thermodynamic variables that scale with the amount of material.
 
-3. **Answer:** $\Delta H_{rxn} = \Sigma\unit{Reactant~bond~enthalpies} - \Sigma\unit{Product~bond~enthalpies}$
+3. **Answer:** $\Delta H_{rxn} = \Sigma\text{Reactant bond enthalpies} - \Sigma\text{Product bond enthalpies}$
 
    **Explanation:** The enthalpy change is calculated by taking the sum of bond enthalpies in the reactants and subtracting the sum of bond enthalpies in the products.
 
